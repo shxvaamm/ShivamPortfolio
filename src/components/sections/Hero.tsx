@@ -26,7 +26,7 @@ export default function PublicHero({ profile }: HeroProps) {
   const bio =
     profile?.bio ||
     profile?.about ||
-    'Building robust, accessible, and performant web products with Next.js, TypeScript, and modern cloud architectures.';
+    'I am a passionate second-year B.Tech student in AI & ML, building robust full-stack applications, algorithms, and real-world software solutions.';
   const shortBio = bio.split(/(?<=[.!?])\s+/)[0] || bio;
 
   const resumeUrl = profile?.resumeUrl;
