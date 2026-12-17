@@ -99,7 +99,7 @@ export default function PublicHeader({ profile }: HeaderProps = {}) {
             className="inline-flex items-center text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B7658] focus-visible:ring-offset-2 rounded px-1 transition-opacity hover:opacity-85"
             aria-label="Shivam Kumar — Home"
           >
-            <span className="font-bebas text-2xl sm:text-3xl tracking-wider leading-none">K</span>
+            <span className="font-bebas text-2xl sm:text-3xl tracking-wider leading-none">S</span>
             <svg
               className="w-3.5 h-6 text-[#0B7658] mx-0.5 inline-block"
               viewBox="0 0 14 24"
@@ -111,7 +111,7 @@ export default function PublicHeader({ profile }: HeaderProps = {}) {
             >
               <line x1="11" y1="3" x2="3" y2="21" />
             </svg>
-            <span className="font-bebas text-2xl sm:text-3xl tracking-wider leading-none">S</span>
+            <span className="font-bebas text-2xl sm:text-3xl tracking-wider leading-none">K</span>
           </Link>
         </div>
 

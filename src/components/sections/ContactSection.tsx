@@ -281,7 +281,7 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                   LOCATION & AVAILABILITY
                 </span>
                 <p className="mt-2 text-sm text-[var(--foreground)] font-medium">
-                  Delhi & Assam, India • Open for On-Site & Remote Roles
+                  Delhi &amp; Mathura, India • Open for On-Site &amp; Remote Roles
                 </p>
               </div>
 
