@@ -50,20 +50,20 @@
 }
 
 html[data-mode="dark"] {
-  --background: #1A1818;
-  --foreground: #E8E4E0;
-  --ink: #E8E4E0;
-  --muted: #857878;
-  --subtle: #B5A8A8;
-  --line: rgba(196, 176, 176, 0.16);
-  --surface: #252121;
-  --surface-2: #302A2A;
-  --accent: #D9C6C6;
-  --btn-bg: #E8E4E0;
-  --btn-fg: #1A1818;
-  --chip-bg: rgba(196, 176, 176, 0.08);
-  --chip-bg-h: rgba(196, 176, 176, 0.16);
-  --chip-line: rgba(196, 176, 176, 0.16);
+  --background: #0B0F14;
+  --foreground: #EEF2F7;
+  --ink: #EEF2F7;
+  --muted: #8B9BB4;
+  --subtle: #B4C2D6;
+  --line: rgba(148, 163, 184, 0.16);
+  --surface: #121821;
+  --surface-2: #1A2330;
+  --accent: #C7D6EA;
+  --btn-bg: #EEF2F7;
+  --btn-fg: #0B0F14;
+  --chip-bg: rgba(148, 163, 184, 0.08);
+  --chip-bg-h: rgba(148, 163, 184, 0.16);
+  --chip-line: rgba(148, 163, 184, 0.16);
   color-scheme: dark;
 }
 
