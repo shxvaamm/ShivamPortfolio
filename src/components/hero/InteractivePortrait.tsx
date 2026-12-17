@@ -260,7 +260,7 @@ export default function InteractivePortrait({ onOpenDevCard }: InteractivePortra
         onPointerLeave={handlePointerLeave}
         onFocus={() => setIsFocused(true)}
         onBlur={() => setIsFocused(false)}
-        className="relative w-[300px] sm:w-[350px] lg:w-[400px] aspect-[515/1024] cursor-pointer select-none rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B7658] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--background)] transition-shadow touch-pan-y"
+        className="relative w-[300px] sm:w-[350px] lg:w-[400px] aspect-[4/5] cursor-pointer select-none rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B7658] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--background)] transition-shadow touch-pan-y"
       >
         {/* Floating "My developer card" Badge on the portrait (Chest area, face clear) */}
         {onOpenDevCard && (
