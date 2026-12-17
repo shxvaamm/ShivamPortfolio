@@ -109,7 +109,7 @@ This document records the exact DOM architecture, materials, color tokens, dimen
 
 ---
 
-## 6. Project Integration Guidelines for Kiran Sinha Portfolio
+## 6. Project Integration Guidelines for Shivam Kumar Portfolio
 
 1. **Doors = Projects:** Each door represents one of Kiran's projects (3 to 6 doors).
 2. **Title on Plate:** Clean project title in uppercase brass typography on `.plate`.

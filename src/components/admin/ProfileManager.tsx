@@ -215,7 +215,7 @@ export default function ProfileManager() {
       <ResumeViewerModal
         isOpen={resumeModalOpen}
         resumeUrl={formData.resumeUrl || ''}
-        title={`${formData.name || 'Kiran Sinha'} - Resume`}
+        title={`${formData.name || 'Shivam Kumar'} - Resume`}
         onClose={() => setResumeModalOpen(false)}
       />
     </div>

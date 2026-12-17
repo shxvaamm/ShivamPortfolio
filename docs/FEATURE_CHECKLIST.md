@@ -1,4 +1,4 @@
-# Feature Checklist & Codebase Audit — Kiran Sinha Portfolio
+# Feature Checklist & Codebase Audit — Shivam Kumar Portfolio
 
 > **Branch:** `redesign-v2`  
 > **Status:** Hero Phase Complete (Intro Loader, Flip Calendar, Verlet Physics Pull-Cord, Hero Layout, Cut-Out Portrait)  
@@ -9,7 +9,7 @@
 ## Phase Progress Status
 - [x] **Phase 1 Foundations:** Design tokens, Lenis smooth scrolling, Onest font (`Bebas Neue` for K/S logo only), theme switching infrastructure, and layout shell.
 - [x] **Header Tagline Fix:** Replaced clipping truncate on desktop with full untruncated display when space permits (`xl:inline-block`), hidden below `xl` for clean balance.
-- [x] **Intro Loader:** Staggered sliding discipline pills (Kiran Sinha, Full-Stack Development, Data Structures & Algorithms, AI & Machine Learning, React & Next.js Builder, Problem Solver) + 000-100 numeric counter. Controlled by `sessionStorage` (once per session) and respects `prefers-reduced-motion`.
+- [x] **Intro Loader:** Staggered sliding discipline pills (Shivam Kumar, Full-Stack Development, Data Structures & Algorithms, AI & Machine Learning, React & Next.js Builder, Problem Solver) + 000-100 numeric counter. Controlled by `sessionStorage` (once per session) and respects `prefers-reduced-motion`.
 - [x] **Flip Calendar:** Spiral-notebook flip card cycling Kiran's 5 verified roles (Full-Stack Developer, AI/ML Student, React & Next.js Builder, Problem Solver, Aspiring Software Engineer) with 3D leaf flip animation and `01 / 05` counter. Supports manual click/tap and keyboard Enter/Space.
 - [x] **Pull-Cord Lamp:** Canvas-based 26-node Verlet integration rope (`$G = 4600\text{ px/s}^2$`) styled as a braided beige cotton cord (`#d6ccba` / `#6f6455`) with brass ferrule, turned walnut teardrop handle, and cast wall shadow (`docs/HOVER_SPEC.md`). Anchored in the right gutter clear of header nav links and theme toggle. Pulling past `80%` travel trips the switch and triggers View Transitions theme toggle; supports pointer drag, mouse brush nudge, touch, and keyboard (`Enter`/`Space`).
 - [x] **Cut-Out Portrait:** Reduced ~9% (`254px` / `290px` / `328px`, `aspect-[515/1024]`) anchored to the bottom status strip with floating "My developer card" button.
@@ -104,7 +104,7 @@ Portfolio_kiran/
 - [ ] **Discreet Admin Access:** Retain subtle footer link to `/admin/login` for portfolio management.
 
 ### B. Hero Section (Implemented & Verified)
-- [x] **Name & Title:** Dynamic rendering of `profile.name` ("Kiran Sinha") and title/headline.
+- [x] **Name & Title:** Dynamic rendering of `profile.name` ("Shivam Kumar") and title/headline.
 - [x] **Bio Preview:** Dynamic rendering of `profile.bio` / `profile.about`.
 - [x] **Portrait Interactive Colour Spotlight Trail:**
   - High-resolution cut-out portrait without any green circle or backdrop halo (clean cut-out photo only).
@@ -210,7 +210,7 @@ Portfolio_kiran/
   - Direct links to LinkedIn and GitHub.
 
 ### J. Architectural Footer & Back-to-Top (Phase f Implemented & Verified)
-- [x] **Giant Viewport Wordmark:** Fluid responsive `KIRAN SINHA` wordmark auto-scaled to viewport width.
+- [x] **Giant Viewport Wordmark:** Fluid responsive `SHIVAM KUMAR` wordmark auto-scaled to viewport width.
 - [x] **Circular Progress Back-To-Top Button:** Interactive SVG circular scroll progress ring tracking page depth with smooth scroll-to-top handler.
 - [x] **Credits & Administration:**
   - "Design inspired by Rishi Thakor" credit.

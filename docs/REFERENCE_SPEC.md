@@ -1,7 +1,7 @@
 # Reference Site Specification — therishithakor.com
 
 > **Reference URL:** `https://therishithakor.com/`  
-> **Redesign Target:** Recreate the aesthetic, typography, animations, physics, and interactive experiences in Next.js (App Router) + Tailwind CSS + Framer Motion + Lenis for Kiran Sinha's portfolio.
+> **Redesign Target:** Recreate the aesthetic, typography, animations, physics, and interactive experiences in Next.js (App Router) + Tailwind CSS + Framer Motion + Lenis for Shivam Kumar's portfolio.
 
 ---
 
@@ -59,7 +59,7 @@ The layout scales with viewport width to preserve exact visual proportions acros
 
 ### A. Intro Staggered Loader (`#loader`)
 - **Visuals:** Full-viewport dark radial gradient backdrop (`#0D0C0C`).
-- **Stack Animation:** A stack of 6 rounded colored pill chips representing developer disciplines (e.g., *Kiran Sinha*, *Full-Stack Engineering*, *Data Structures & Algorithms*, *AI & Machine Learning*, *Cloud Architecture*, *System Design*).
+- **Stack Animation:** A stack of 6 rounded colored pill chips representing developer disciplines (e.g., *Shivam Kumar*, *Full-Stack Engineering*, *Data Structures & Algorithms*, *AI & Machine Learning*, *Cloud Architecture*, *System Design*).
 - **Movement:** Pills slide in alternately from left (`--dir: -1`) and right (`--dir: 1`) with staggered timing.
 - **Counter:** Mechanical tabular counter ticking smoothly from `000` to `100` alongside an animated progress bar.
 - **Exit Sequence:** Upon reaching 100%, the curtain transforms upward (`transform: translateY(-100%)`, `duration: 0.85s`, `cubic-bezier(.76, 0, .24, 1)`), adding `body.ready` and animating the hero's text line masks.
@@ -140,7 +140,7 @@ The layout scales with viewport width to preserve exact visual proportions acros
   - Animated progress indicator (`1 of 5` to `5 of 5`) and celebratory completion screen
 
 ### I. Architectural Footer & Back-to-Top
-- **Dynamic Brand Wordmark:** Full-bleed name ("KIRAN SINHA") dynamically scaled with JavaScript font-fitting (`--wf`) to span the full viewport width.
+- **Dynamic Brand Wordmark:** Full-bleed name ("SHIVAM KUMAR") dynamically scaled with JavaScript font-fitting (`--wf`) to span the full viewport width.
 - **Section Color Blending:** Footer top corners dynamically sample the background color of the preceding section for seamless visual continuity.
 - **Smart Back-to-Top:** Floating circular button with circular SVG scroll progress fill that automatically flips contrast when hovering over dark or light sections.
 - **Admin Access:** Subtle, discreet admin portal link for portfolio owners.

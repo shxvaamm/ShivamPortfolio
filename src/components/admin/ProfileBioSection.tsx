@@ -25,7 +25,7 @@ export default function ProfileBioSection({
             required
             value={formData.name || ''}
             onChange={(e) => onChange({ name: e.target.value })}
-            placeholder="e.g. Kiran Sinha"
+            placeholder="e.g. Shivam Kumar"
             className="w-full px-3 py-2 border border-gray-300 rounded text-xs bg-white text-gray-900 focus:outline-none focus:border-gray-500"
           />
         </div>

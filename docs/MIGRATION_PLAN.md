@@ -1,4 +1,4 @@
-# Section-by-Section Migration Plan: Kiran Sinha Portfolio Redesign
+# Section-by-Section Migration Plan: Shivam Kumar Portfolio Redesign
 
 > **Target Branch:** `redesign-v2`  
 > **Source Portfolio:** `https://kiransinha-portfolio.vercel.app/`  
@@ -42,14 +42,14 @@ The redesign transforms the portfolio into an interactive, physics-driven develo
 - **Reference Element:** 6-pill discipline loader (`#loader`) + fluid hero typography + cut-out portrait with live status badge.
 - **Kiran's Implementation:**
   - Staggered intro loader with 6 sliding pills:
-    1. *Kiran Sinha*
+    1. *Shivam Kumar*
     2. *Full-Stack Development*
     3. *Data Structures & Algorithms*
     4. *AI & Machine Learning*
     5. *Cloud & Distributed Systems*
     6. *System Design*
   - Numeric progress counter ticking `000` to `100` before revealing the page.
-  - Fluid typography headline (*KIRAN SINHA*) with animated text line masks.
+  - Fluid typography headline (*SHIVAM KUMAR*) with animated text line masks.
   - Live status indicator ("Available for Opportunities / Fall 2026").
   - Cut-out hero portrait with ambient background glow.
   - Primary CTA buttons: "Get in Touch" (scrolls to contact), "View Resume" (opens resume modal), and "LinkedIn".
@@ -122,7 +122,7 @@ The redesign transforms the portfolio into an interactive, physics-driven develo
 - **Kiran's Implementation:**
   - Competitive programming & open-source profile badges (LeetCode, CodeChef, Codeforces, GitHub).
   - Verified certifications cards with issuer details and credential links.
-  - Giant "KIRAN SINHA" wordmark auto-sized to viewport width.
+  - Giant "SHIVAM KUMAR" wordmark auto-sized to viewport width.
   - Back-to-top floating button with SVG circular scroll progress ring.
   - Discreet `/admin/login` link.
 
